@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- COVER -->
+<section id="cover">
+
+    <div class="overlay">
+
+        <h3>The Wedding Of</h3>
+
+        <h1>Rozi & Siti</h1>
+
+        <p>Kepada Yth.</p>
+
+        <h2 id="guest">Tamu Undangan</h2>
+
+        <button onclick="bukaUndangan()">
+            Buka Undangan
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ISI WEBSITE -->
+<div id="content">
+
+           
+
+    <!-- VIDEO -->
+    <section class="video">
+
+        <video autoplay muted loop playsinline controls>
+
+            <source src="assets/Undang.mp4.mov" type="video/mp4">
+
+        </video>
+
+    </section>
+
+    <!-- MEMPELAI -->
+    <section class="mempelai">
+
+        <h2>Mempelai</h2>
+
+        <img src="assets/foto1.jpg" class="foto">
+
+        <h3>Rozi</h3>
+
+        <p>Putra Bapak ...</p>
+
+        <br>
+
+        <img src="assets/foto2.jpg" class="foto">
+
+        <h3>Siti</h3>
+
+        <p>Putri Ibu ...</p>
+
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown">
+
+        <h2>Menuju Hari Bahagia</h2>
+
+        <div id="timer"></div>
+
+    </section>
+
+    <!-- GALERI -->
+    <section class="gallery">
+
+        <h2>Galeri</h2>
+
+        <img src="assets/foto1.jpg" class="galeri">
+
+        <img src="assets/foto2.jpg" class="galeri">
+
+        <img src="assets/foto3.jpg" class="galeri">
+
+    </section>
+
+    <!-- LOKASI -->
+    <section class="lokasi">
+
+        <h2>Lokasi</h2>
+
+        <p>Gedung Serbaguna Jombang</p>
+
+        <button>Buka Google Maps</button>
+
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp">
+
+        <h2>Konfirmasi Kehadiran</h2>
+
+        <input type="text" placeholder="Nama">
+
+        <select>
+
+            <option>Hadir</option>
+
+            <option>Tidak Hadir</option>
+
+        </select>
+
+        <textarea placeholder="Ucapan"></textarea>
+
+        <button>Kirim</button>
+
+    </section>
+
+    <!-- GIFT -->
+    <section class="gift">
+
+        <h2>Amplop Digital</h2>
+
+        <img src="assets/qris.png" class="qris">
+
+        <p>BCA : 1234567890</p>
+
+        <button>Salin Rekening</button>
+
+    </section>
+
+</div>
+
+<audio id="musik" loop>
+
+    <source src="assets/musik.mp3" type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
